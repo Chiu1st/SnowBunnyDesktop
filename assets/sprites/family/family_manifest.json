@@ -1,0 +1,114 @@
+{
+  "kun": {
+    "w": 231,
+    "h": 320,
+    "left_eye": [
+      0.4038,
+      0.375
+    ],
+    "right_eye": [
+      0.8075,
+      0.3669
+    ],
+    "eye_r_frac": 0.032,
+    "file": "bunny_kun.png",
+    "label": "银灰中分坤兔",
+    "baked_eyes": true
+  },
+  "twintails": {
+    "w": 320,
+    "h": 311,
+    "left_eye": [
+      0.4038,
+      0.3733
+    ],
+    "right_eye": [
+      0.6988,
+      0.3671
+    ],
+    "eye_r_frac": 0.032,
+    "file": "bunny_twintails.png",
+    "label": "粉紫双马尾兔",
+    "baked_eyes": true
+  },
+  "chubby": {
+    "w": 252,
+    "h": 320,
+    "left_eye": [
+      0.3813,
+      0.2831
+    ],
+    "right_eye": [
+      0.677,
+      0.2807
+    ],
+    "eye_r_frac": 0.032,
+    "file": "bunny_chubby.png",
+    "label": "超大肥宅胖兔",
+    "baked_eyes": true
+  },
+  "goggles": {
+    "w": 228,
+    "h": 320,
+    "left_eye": [
+      0.3195,
+      0.3775
+    ],
+    "right_eye": [
+      0.7526,
+      0.3801
+    ],
+    "eye_r_frac": 0.032,
+    "file": "bunny_goggles.png",
+    "label": "护目镜夹克兔",
+    "baked_eyes": true
+  },
+  "tracksuit": {
+    "w": 214,
+    "h": 320,
+    "left_eye": [
+      0.3021,
+      0.3744
+    ],
+    "right_eye": [
+      0.7546,
+      0.3726
+    ],
+    "eye_r_frac": 0.032,
+    "file": "bunny_tracksuit.png",
+    "label": "三道杠外套兔",
+    "baked_eyes": true
+  },
+  "overalls": {
+    "w": 215,
+    "h": 320,
+    "left_eye": [
+      0.2835,
+      0.3735
+    ],
+    "right_eye": [
+      0.7398,
+      0.3711
+    ],
+    "eye_r_frac": 0.032,
+    "file": "bunny_overalls.png",
+    "label": "奶油背带裤兔",
+    "baked_eyes": true
+  },
+  "classic": {
+    "w": 212,
+    "h": 320,
+    "left_eye": [
+      0.218,
+      0.3709
+    ],
+    "right_eye": [
+      0.7816,
+      0.3729
+    ],
+    "eye_r_frac": 0.032,
+    "file": "bunny_classic.png",
+    "label": "经典纯白萌兔",
+    "baked_eyes": true
+  }
+}
